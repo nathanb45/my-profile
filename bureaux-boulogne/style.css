@@ -106,3 +106,40 @@ a{color:#0a0a0a}
   .decors{margin-top:100px}
   .decors .wrap{padding-top:88px;padding-bottom:88px}
 }
+
+/* Mise en avant "5 min de Paris" */
+.hero h1 .hl{background:#0a0a0a;color:#fff;padding:0 .12em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.paris{padding-top:120px}
+.paris-grid{display:flex;flex-wrap:wrap;gap:24px 56px;align-items:flex-end;border-top:2px solid #0a0a0a;border-bottom:2px solid #0a0a0a;padding:48px 0}
+.paris-grid>b{font-size:clamp(96px,16vw,240px);line-height:.85;letter-spacing:-.05em}
+.paris-grid>div{flex:1 1 360px}
+.paris-grid h2{font-size:clamp(36px,4.4vw,64px);margin-bottom:20px}
+.paris-grid p{margin:0;font-size:18px;line-height:1.55;color:#3a3a3a;max-width:560px}
+
+/* CTA intermédiaires */
+.cta-line{display:flex;flex-wrap:wrap;gap:20px 32px;align-items:center;justify-content:space-between;margin-top:56px;padding:32px 40px;background:#f4f4f4;border-radius:6px}
+.cta-line p{margin:0;font-family:Archivo,sans-serif;font-weight:800;font-size:clamp(20px,2.2vw,28px);letter-spacing:-.02em}
+.btn-white{background:#fff;color:#0a0a0a;border-color:#fff;margin-top:40px}
+.btn-white:hover{background:#d9d9d9;border-color:#d9d9d9}
+
+/* Formulaire court */
+.form{align-content:start}
+.form-title{grid-column:1/-1;margin:0 0 4px;font-family:Archivo,sans-serif;font-weight:900;font-size:28px;letter-spacing:-.02em}
+.form-note{margin:-8px 0 0;text-align:center;font-size:14px;color:#5c5c5c}
+.more{border-top:1px solid #d6d6d6;padding-top:16px}
+.more summary{cursor:pointer;font-size:15px;font-weight:600;color:#3a3a3a;min-height:32px}
+.more-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:16px}
+.more-fields .full{grid-column:1/-1}
+
+/* Bouton fixe sur mobile */
+.sticky-cta{display:none}
+@media (max-width:640px){
+  .cta-line{padding:24px}
+  .more-fields{grid-template-columns:1fr}
+  .paris{padding-top:88px}
+  .sticky-cta{display:block;position:fixed;left:16px;right:16px;bottom:16px;z-index:20;text-align:center;padding:16px;border-radius:999px;background:#0a0a0a;color:#fff;text-decoration:none;font-weight:600;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+  .footer{padding-bottom:84px}
+}
+html{scroll-padding-top:90px}
+.sticky-cta.hide{opacity:0;pointer-events:none}
+.sticky-cta{transition:opacity .2s}
