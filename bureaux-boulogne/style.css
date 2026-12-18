@@ -179,3 +179,11 @@ html,body{overflow-x:clip}
 .dates{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
 .nowrap{white-space:nowrap}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+
+/* Espacements hero / chiffres */
+.hero .ticker+.hero-img{margin-top:32px;border-radius:6px}
+.hero-img{height:clamp(300px,46vw,640px)}
+.stats{grid-template-columns:repeat(4,minmax(0,1fr));column-gap:32px;margin-top:8px}
+.stat{padding:32px 0}
+.stat b{font-size:clamp(34px,3.8vw,54px)}
+@media (max-width:900px){.stats{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:24px}.stat{padding:24px 0}}
