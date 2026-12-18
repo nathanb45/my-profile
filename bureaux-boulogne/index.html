@@ -22,7 +22,6 @@
     <a href="#" class="logo">Bureaux<span> · </span>Boulogne</a>
     <nav class="nav">
       <a href="#espaces">Espaces</a>
-      <a href="#decors">Décors</a>
       <a href="#infos">Infos pratiques</a>
       <a href="#contact" class="btn btn-dark">Demander une visite</a>
     </nav>
@@ -30,15 +29,21 @@
 </header>
 
 <main>
-<section class="hero wrap">
+<section class="hero wrap" id="top">
   <p class="eyebrow">Lieu de tournage · Boulogne-Billancourt</p>
-  <h1 class="display"><span class="hl">À 5 min de Paris.</span><br>2 000 m² de décors sur 6 étages.</h1>
+  <h1 class="display"><span class="hl">À 5 min de Paris.</span><br>2 000 m² de décors sur 6&nbsp;étages.</h1>
   <div class="hero-row">
-    <p>Un immeuble de bureaux entier pour vos tournages, aux portes de Paris. Chaque étage a son propre décor, et chacun se loue séparément.</p>
+    <p>Un immeuble de bureaux entier, fait pour les tournages, aux portes de Paris. Chaque étage a son propre décor, et chacun se loue séparément.</p>
     <div class="btns">
       <a href="#contact" class="btn btn-dark">Me faire recontacter</a>
       <a href="#espaces" class="btn btn-line">Voir les espaces</a>
     </div>
+  </div>
+  <div class="who">
+    <p>Tout le monde peut tourner ici :</p>
+    <ul class="pills pills-sm">
+      <li class="pill">Films</li><li class="pill">Pubs</li><li class="pill">Séries</li><li class="pill">Clips</li><li class="pill">Shootings photo</li>
+    </ul>
   </div>
   <img class="hero-img" src="images/accueil.jpg" alt="Accueil avec mur lumineux néon bleu et rouge, sol en marbre" width="1284" height="852">
 </section>
@@ -74,23 +79,6 @@
   </div>
 </section>
 
-<section id="decors" class="decors">
-  <div class="wrap">
-    <p class="eyebrow">Ouvert à toutes les productions</p>
-    <h2 class="display">Tout le monde peut tourner ici.</h2>
-    <div class="pills">
-      <span class="pill">Films</span>
-      <span class="pill">Pubs</span>
-      <span class="pill">Séries</span>
-      <span class="pill">Clips</span>
-      <span class="pill">Shootings photo</span>
-      <span class="pill">Contenus de marque</span>
-    </div>
-    <p class="note">Vous imaginez l'histoire, l'immeuble s'y prête. Un étage ou le bâtiment entier, pour une journée ou plusieurs.</p>
-    <a href="#contact" class="btn btn-white">Entrer en contact</a>
-  </div>
-</section>
-
 <section class="paris wrap">
   <div class="paris-grid">
     <b class="display">5 min</b>
@@ -105,10 +93,8 @@
   <h2 class="display" style="margin-bottom:48px">Infos pratiques</h2>
   <div class="infos">
     <div class="info"><small>Surface</small><strong>2 000 m² sur 6 étages</strong></div>
-    <div class="info"><small>Location</small><strong>À l'étage ou l'immeuble entier</strong></div>
     <div class="info"><small>Accès</small><strong>À 5 min de Paris</strong></div>
     <div class="info"><small>Stationnement</small><strong>Parking sur place</strong></div>
-    <div class="info"><small>Électricité</small><strong>[PUISSANCE DISPONIBLE]</strong></div>
     <div class="info"><small>Horaires</small><strong>[SEMAINE / WEEK-END / NUIT]</strong></div>
   </div>
 </section>
@@ -117,7 +103,7 @@
   <div class="contact-grid">
     <div class="contact-text">
       <h2 class="display">On vous rappelle.</h2>
-      <p>Laissez juste votre nom et un moyen de vous joindre. On vous recontacte vite pour une visite ou vos dates.</p>
+      <p>Laissez votre nom, un moyen de vous joindre et vos dates. On vous recontacte vite pour organiser une visite.</p>
       <div class="btns">
         <a href="tel:[TELEPHONE]" class="btn btn-line" id="cta-tel">Appeler · [TÉLÉPHONE]</a>
         <a href="https://wa.me/[NUMERO_INTERNATIONAL_SANS_PLUS]" class="btn btn-line" id="cta-whatsapp" target="_blank" rel="noopener">WhatsApp</a>
@@ -131,18 +117,18 @@
       <label>Prénom<input type="text" name="prenom" required autocomplete="given-name"></label>
       <label>Nom<input type="text" name="nom" required autocomplete="family-name"></label>
       <label class="full">Téléphone ou email<input type="text" name="contact" required autocomplete="tel" inputmode="email"></label>
+      <label>Date(s) de tournage<input type="text" name="dates" required placeholder="ex. 12–14 mars"></label>
+      <label>Type de production
+        <select name="type" required>
+          <option value="">Choisir…</option><option>Film</option><option>Pub</option><option>Série</option>
+          <option>Clip</option><option>Shooting photo</option><option>Autre</option>
+        </select>
+      </label>
       <button type="submit">Me faire recontacter</button>
-      <p class="form-note full">30 secondes, sans engagement.</p>
+      <p class="form-note full">1 minute, sans engagement.</p>
       <details class="more full">
-        <summary>Ajouter des infos sur le projet (facultatif)</summary>
+        <summary>Ajouter un mot sur le projet (facultatif)</summary>
         <div class="more-fields">
-          <label>Date(s) de tournage<input type="text" name="dates" placeholder="ex. 12–14 mars"></label>
-          <label>Type de production
-            <select name="type">
-              <option value="">—</option><option>Publicité</option><option>Film</option><option>Série</option>
-              <option>Clip</option><option>Shooting photo</option><option>Contenu de marque</option><option>Autre</option>
-            </select>
-          </label>
           <label class="full">Le projet en deux lignes<textarea name="message" rows="3"></textarea></label>
         </div>
       </details>
@@ -161,8 +147,9 @@
 
 <a href="#contact" class="sticky-cta" id="sticky-cta">Me faire recontacter</a>
 <script>
-{const b=document.getElementById('sticky-cta'),c=document.getElementById('contact');
-if('IntersectionObserver' in window){const io=new IntersectionObserver(e=>b.classList.toggle('hide',e[0].isIntersecting));io.observe(c);}}
+{const b=document.getElementById('sticky-cta'),t=[document.getElementById('top'),document.getElementById('contact')],v=new Set();
+b.classList.add('hide');
+if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>{for(const e of es)e.isIntersecting?v.add(e.target):v.delete(e.target);b.classList.toggle('hide',v.size>0)});t.forEach(x=>io.observe(x));}else b.classList.remove('hide');}
 </script>
 
 </body>
