@@ -169,3 +169,11 @@ html,body{overflow-x:clip}
 .footer .wrap{font-size:15px}
 .ticker-track{animation-duration:16s}
 .gallery-note{margin:20px 0 0;font-size:15px;color:#0a0a0a}
+
+/* Formulaire : astérisques et dates */
+.req{color:#c8102e;margin-left:2px}
+.dates{border:0;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 20px}
+.dates legend{grid-column:1/-1;padding:0;margin-bottom:8px;font-size:15px;font-weight:600}
+.dates label{font-weight:500}
+.form input[type=date]{cursor:pointer}
+.dates{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}

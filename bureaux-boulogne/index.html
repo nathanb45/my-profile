@@ -19,7 +19,7 @@
 
 <header class="header">
   <div class="wrap">
-    <a href="#" class="logo">Bureaux<span> · </span>Boulogne</a>
+    <a href="#" class="logo">Bureaux de tournage</a>
     <nav class="nav">
       <a href="#espaces">Espaces</a>
       <a href="#infos">Infos pratiques</a>
@@ -69,7 +69,6 @@
     <figure><img src="images/terrasse.jpg" alt="Terrasse végétalisée le long de la façade vitrée" loading="lazy"><figcaption>Terrasse végétalisée</figcaption></figure>
     <figure><img src="images/facade.jpg" alt="Façade de l'immeuble entièrement vitrée" loading="lazy"><figcaption>Façade en verre</figcaption></figure>
   </div>
-  <p class="gallery-note">Photos non contractuelles.</p>
   <div class="cta-line">
     <p>Visite des lieux sur rendez-vous.</p>
     <a href="#contact" class="btn btn-dark">Visiter les lieux</a>
@@ -89,23 +88,22 @@
     <!-- FORMULAIRE : remplacer [ID_FORMSPREE] par l'identifiant obtenu sur formspree.io (gratuit), les demandes arrivent alors par email -->
     <form class="form" id="form-contact" action="https://formspree.io/f/[ID_FORMSPREE]" method="POST">
       <p class="form-title">Me faire recontacter</p>
-      <label>Prénom<input type="text" name="prenom" required autocomplete="given-name"></label>
-      <label>Nom<input type="text" name="nom" required autocomplete="family-name"></label>
-      <label class="full">Téléphone ou email<input type="text" name="contact" required autocomplete="tel" inputmode="email"></label>
-      <label>Date(s) de tournage<input type="text" name="dates" required placeholder="ex. 12–14 mars"></label>
-      <label>Type de production
+      <label><span class="lbl">Prénom <span class="req" aria-hidden="true">*</span></span><input type="text" name="prenom" required autocomplete="given-name"></label>
+      <label><span class="lbl">Nom <span class="req" aria-hidden="true">*</span></span><input type="text" name="nom" required autocomplete="family-name"></label>
+      <label class="full"><span class="lbl">Téléphone <span class="req" aria-hidden="true">*</span></span><input type="tel" name="telephone" required autocomplete="tel" inputmode="tel"></label>
+      <fieldset class="dates full">
+        <legend>Dates de tournage <span class="req" aria-hidden="true">*</span></legend>
+        <label>Du<input type="date" name="date_debut" id="date-debut" required></label>
+        <label>Au<input type="date" name="date_fin" id="date-fin" required></label>
+      </fieldset>
+      <label class="full"><span class="lbl">Type de production <span class="req" aria-hidden="true">*</span></span>
         <select name="type" required>
           <option value="">Choisir…</option><option>Film</option><option>Pub</option><option>Série</option>
           <option>Clip</option><option>Shooting photo</option><option>Autre</option>
         </select>
       </label>
+      <label class="full">Précisions sur le projet<textarea name="message" rows="3"></textarea></label>
       <button type="submit">Me faire recontacter</button>
-      <details class="more full">
-        <summary>Précisions sur le projet (facultatif)</summary>
-        <div class="more-fields">
-          <label class="full">Le projet en deux lignes<textarea name="message" rows="3"></textarea></label>
-        </div>
-      </details>
     </form>
   </div>
 </section>
@@ -113,7 +111,7 @@
 
 <footer class="footer">
   <div class="wrap">
-    <a href="#" class="logo" style="font-size:16px">Bureaux · Boulogne</a>
+    <a href="#" class="logo" style="font-size:16px">Bureaux de tournage</a>
     <div class="links"><a href="mentions-legales.html">Mentions légales</a><a href="mentions-legales.html#confidentialite">Confidentialité</a></div>
   </div>
 </footer>
@@ -123,6 +121,8 @@
 {const b=document.getElementById('sticky-cta'),t=[document.getElementById('top'),document.getElementById('contact')],v=new Set();
 b.classList.add('hide');
 if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>{for(const e of es)e.isIntersecting?v.add(e.target):v.delete(e.target);b.classList.toggle('hide',v.size>0)});t.forEach(x=>io.observe(x));}else b.classList.remove('hide');}
+{const d=document.getElementById('date-debut'),f=document.getElementById('date-fin'),n=new Date(),t=`${n.getFullYear()}-${String(n.getMonth()+1).padStart(2,'0')}-${String(n.getDate()).padStart(2,'0')}`;
+d.min=t;f.min=t;d.addEventListener('change',()=>{f.min=d.value||t;if(!f.value||f.value<d.value)f.value=d.value;});}
 </script>
 
 </body>
