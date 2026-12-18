@@ -5,7 +5,7 @@ img{display:block;max-width:100%}
 a{color:#0a0a0a}
 .wrap{max-width:1360px;margin:0 auto;padding:0 40px}
 .display{font-family:Archivo,sans-serif;font-weight:900;letter-spacing:-.035em;line-height:1;margin:0}
-.eyebrow{margin:0 0 20px;font-size:14px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#6b6b6b}
+.eyebrow{margin:0 0 20px;font-size:14px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#0a0a0a}
 .btn{display:inline-block;text-decoration:none;padding:18px 28px;border-radius:999px;font-weight:600;font-size:16px;border:2px solid #0a0a0a;transition:background .2s,color .2s}
 .btn-dark{background:#0a0a0a;color:#fff}
 .btn-dark:hover{background:#333;border-color:#333;color:#fff}
@@ -16,30 +16,30 @@ a{color:#0a0a0a}
 .header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.92);backdrop-filter:blur(10px)}
 .header .wrap{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding-top:20px;padding-bottom:20px}
 .logo{font-family:Archivo,sans-serif;font-weight:900;font-size:20px;letter-spacing:-.02em;text-transform:uppercase;text-decoration:none}
-.logo span{color:#8a8a8a}
+.logo span{color:#0a0a0a}
 .nav{display:flex;flex-wrap:wrap;gap:28px;align-items:center;font-size:15px;font-weight:500}
 .nav a{text-decoration:none}
-.nav a:not(.btn):hover{color:#555}
+.nav a:not(.btn):hover{text-decoration:underline}
 .nav .btn{padding:12px 20px;font-size:15px}
 
 /* Hero */
 .hero{padding-top:48px}
 .hero h1{font-size:clamp(46px,7.4vw,112px);line-height:.95;letter-spacing:-.04em;max-width:1200px}
 .hero-row{display:flex;flex-wrap:wrap;gap:32px;align-items:flex-end;justify-content:space-between;margin-top:36px}
-.hero-row p{margin:0;font-size:20px;line-height:1.5;color:#3a3a3a;max-width:560px}
+.hero-row p{margin:0;font-size:20px;line-height:1.5;color:#0a0a0a;max-width:560px}
 .hero-img{width:100%;height:clamp(320px,52vw,720px);object-fit:cover;margin-top:56px;border-radius:6px}
 
 /* Stats */
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));border-bottom:2px solid #0a0a0a}
 .stat{padding:36px 24px 36px 0}
 .stat b{display:block;font-family:Archivo,sans-serif;font-weight:900;font-size:56px;letter-spacing:-.03em;line-height:1}
-.stat span{display:block;margin-top:10px;color:#5c5c5c;font-size:15px}
+.stat span{display:block;margin-top:10px;color:#0a0a0a;font-size:15px}
 
 /* Sections */
 .section{padding-top:120px}
 .section h2{font-size:clamp(40px,5vw,72px)}
 .section-head{display:flex;flex-wrap:wrap;gap:24px;align-items:flex-end;justify-content:space-between;margin-bottom:48px}
-.section-head p{margin:0;font-size:17px;line-height:1.5;color:#4a4a4a;max-width:440px}
+.section-head p{margin:0;font-size:17px;line-height:1.5;color:#0a0a0a;max-width:440px}
 
 /* Gallery */
 .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
@@ -63,7 +63,7 @@ a{color:#0a0a0a}
 /* Infos */
 .infos{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));column-gap:48px}
 .info{border-top:2px solid #0a0a0a;padding:22px 0 30px}
-.info small{display:block;font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#6b6b6b}
+.info small{display:block;font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#0a0a0a}
 .info strong{display:block;margin-top:8px;font-family:Archivo,sans-serif;font-weight:800;font-size:24px}
 
 /* Contact */
@@ -71,8 +71,8 @@ a{color:#0a0a0a}
 .contact-grid{display:flex;flex-wrap:wrap;gap:64px}
 .contact-text{flex:1 1 420px;min-width:0}
 .contact-text h2{font-size:clamp(44px,6vw,88px);letter-spacing:-.04em;line-height:.95}
-.contact-text p{margin:28px 0 36px;font-size:18px;line-height:1.55;color:#3a3a3a;max-width:460px}
-.contact-text .mail{margin:24px 0 0;font-size:15px;color:#5c5c5c}
+.contact-text p{margin:28px 0 36px;font-size:18px;line-height:1.55;color:#0a0a0a;max-width:460px}
+.contact-text .mail{margin:24px 0 0;font-size:15px;color:#0a0a0a}
 .form{flex:1 1 480px;min-width:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;background:#f4f4f4;padding:40px;border-radius:6px}
 .form label{display:flex;flex-direction:column;gap:8px;font-size:14px;font-weight:600}
 .form .full{grid-column:1/-1}
@@ -84,8 +84,8 @@ a{color:#0a0a0a}
 
 /* Footer */
 .footer{border-top:2px solid #0a0a0a}
-.footer .wrap{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;padding-top:32px;padding-bottom:32px;font-size:14px;color:#5c5c5c}
-.footer a{color:#5c5c5c}
+.footer .wrap{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;padding-top:32px;padding-bottom:32px;font-size:14px;color:#0a0a0a}
+.footer a{color:#0a0a0a}
 .footer .links{display:flex;gap:20px}
 
 /* Legal page */
@@ -114,7 +114,7 @@ a{color:#0a0a0a}
 .paris-grid>b{font-size:clamp(96px,16vw,240px);line-height:.85;letter-spacing:-.05em}
 .paris-grid>div{flex:1 1 360px}
 .paris-grid h2{font-size:clamp(36px,4.4vw,64px);margin-bottom:20px}
-.paris-grid p{margin:0;font-size:18px;line-height:1.55;color:#3a3a3a;max-width:560px}
+.paris-grid p{margin:0;font-size:18px;line-height:1.55;color:#0a0a0a;max-width:560px}
 
 /* CTA intermédiaires */
 .cta-line{display:flex;flex-wrap:wrap;gap:20px 32px;align-items:center;justify-content:space-between;margin-top:56px;padding:32px 40px;background:#f4f4f4;border-radius:6px}
@@ -125,9 +125,9 @@ a{color:#0a0a0a}
 /* Formulaire court */
 .form{align-content:start}
 .form-title{grid-column:1/-1;margin:0 0 4px;font-family:Archivo,sans-serif;font-weight:900;font-size:28px;letter-spacing:-.02em}
-.form-note{margin:-8px 0 0;text-align:center;font-size:14px;color:#5c5c5c}
+.form-note{margin:-8px 0 0;text-align:center;font-size:14px;color:#0a0a0a}
 .more{border-top:1px solid #d6d6d6;padding-top:16px}
-.more summary{cursor:pointer;font-size:15px;font-weight:600;color:#3a3a3a;min-height:32px}
+.more summary{cursor:pointer;font-size:15px;font-weight:600;color:#0a0a0a;min-height:32px}
 .more-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:16px}
 .more-fields .full{grid-column:1/-1}
 
@@ -161,3 +161,10 @@ html,body{overflow-x:clip}
 @media (max-width:640px){.ticker{margin-top:32px;padding:16px 0}}
 .stat b{white-space:nowrap}
 @media (max-width:640px){.stat b{font-size:clamp(26px,8vw,40px)}}
+
+/* Lisibilité : tailles minimales */
+.nav{font-size:16px}
+.stat span{font-size:17px}
+.form label{font-size:15px}
+.footer .wrap{font-size:15px}
+.ticker-track{animation-duration:16s}
