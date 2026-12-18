@@ -85,8 +85,13 @@
       </div>
     </div>
 
-    <!-- FORMULAIRE : remplacer [ID_FORMSPREE] par l'identifiant obtenu sur formspree.io (gratuit), les demandes arrivent alors par email -->
-    <form class="form" id="form-contact" action="https://formspree.io/f/[ID_FORMSPREE]" method="POST">
+    <!-- FORMULAIRE : les demandes sont envoyées par email via FormSubmit (formsubmit.co) -->
+    <form class="form" id="form-contact" action="https://formsubmit.co/nathane.contact@gmail.com" method="POST">
+      <input type="hidden" name="_subject" value="Nouvelle demande de tournage – Bureaux de tournage">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_next" value="https://nathanb45.github.io/my-profile/bureaux-boulogne/merci.html">
+      <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
       <p class="form-title">Me faire recontacter</p>
       <label><span class="lbl">Prénom <span class="req" aria-hidden="true">*</span></span><input type="text" name="prenom" required autocomplete="given-name"></label>
       <label><span class="lbl">Nom <span class="req" aria-hidden="true">*</span></span><input type="text" name="nom" required autocomplete="family-name"></label>
