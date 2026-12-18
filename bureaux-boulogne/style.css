@@ -144,10 +144,20 @@ html{scroll-padding-top:90px}
 .sticky-cta.hide{opacity:0;pointer-events:none}
 .sticky-cta{transition:opacity .2s}
 
-/* Productions dans le hero */
-.who{display:flex;flex-wrap:wrap;gap:14px 18px;align-items:center;margin-top:40px}
-.who p{margin:0;font-family:Archivo,sans-serif;font-weight:800;font-size:22px;letter-spacing:-.01em}
-.pills-sm{list-style:none;margin:0;padding:0;gap:10px}
-.pills-sm .pill{border-color:#0a0a0a;font-size:17px;padding:9px 18px}
-.hero .who+.hero-img{margin-top:36px}
-@media (max-width:640px){.who p{font-size:19px}.pills-sm .pill{font-size:15px;padding:8px 14px}}
+
+/* Bandeau défilant des productions */
+html,body{overflow-x:clip}
+.hero-row p strong{color:#0a0a0a;font-weight:600}
+.ticker{margin:44px calc(50% - 50vw) 0;background:#0a0a0a;color:#fff;overflow:hidden;padding:22px 0}
+.ticker-track{display:flex;width:max-content;animation:tick 28s linear infinite}
+.ticker-list{display:flex;list-style:none;margin:0;padding:0}
+.ticker-list li{display:flex;align-items:center;font-family:Archivo,sans-serif;font-weight:900;font-size:clamp(34px,5vw,68px);letter-spacing:-.03em;line-height:1;white-space:nowrap}
+.ticker-list li::after{content:"";width:.32em;height:.32em;margin:0 .6em;border:3px solid #fff;border-radius:50%}
+@keyframes tick{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.ticker-track{animation:none;flex-wrap:wrap;width:auto}.ticker-list[aria-hidden]{display:none}.ticker-list{flex-wrap:wrap;padding:0 40px}}
+.hero .ticker+.hero-img{margin-top:0;border-radius:0 0 6px 6px}
+.btn-wa{background:#25d366;border-color:#25d366;color:#0a0a0a}
+.btn-wa:hover{background:#1ebe5a;border-color:#1ebe5a;color:#0a0a0a}
+@media (max-width:640px){.ticker{margin-top:32px;padding:16px 0}}
+.stat b{white-space:nowrap}
+@media (max-width:640px){.stat b{font-size:clamp(26px,8vw,40px)}}
